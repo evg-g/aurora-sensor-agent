@@ -10,7 +10,7 @@ dependencies = [
     "pydantic>=2.9,<3",
     "structlog>=24.4,<27",
     "paho-mqtt>=2.1,<3",
-    "httpx>=0.27,<0.29",
+    "httpx>=0.27,<0.30",
     "cryptography>=50.0.2,<51",
     "PyYAML>=6.0,<7",
 ]
